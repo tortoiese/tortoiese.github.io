@@ -6,11 +6,11 @@ site:
   intro:
     - 명지대학교 정보통신공학과에 재학중이며 MJSEC 보안 동아리 5기 스터디 멘토 및 운영진으로 활동중입니다.
     - WhiteHat School 4기에서 악성페이로드를 이용한 AV/EDR 우회기법 연구를 진행하였습니다.
-    - 리버싱, 웹해킹, 포너블, 악성코드 연구 및 개발 등에 관심이 있습니다.
+    - 리버싱, 웹해킹, 포너블, 클라우드 보안, 악성코드 연구 및 개발 등에 관심이 있습니다.
   intro_en:
     - I am an undergraduate in Information and Communication Engineering at Myongji University, and a study mentor and staff member for the 5th cohort of the MJSEC security club.
     - At WhiteHat School (4th cohort), I researched AV/EDR evasion techniques using malicious payloads.
-    - I am interested in reverse engineering, web hacking, binary exploitation, and malware research and development.
+    - I am interested in reverse engineering, web hacking, binary exploitation, cloud security, and malware research and development.
   photo: /assets/img/uploads/img_1598.jpeg
 links:
   github: https://github.com/tortoiese
@@ -52,11 +52,11 @@ projects:
     name: 악성페이로드의 변환 및 로딩방식에 따른 상용 AV 우회 POC코드 개발
     name_en: PoC Development for Bypassing Commercial AV by Payload Transformation and Loading Method
     desc: |-
-      오픈소스 악성코드를 사용하여 백신(AV) 우회기법을 개발한 프로젝트입니다.
-      국내외 상용 백신 6종 우회에 성공하였고, 한국정보처리학회 ACK 2026 에서 발표하였습니다.
+      오픈소스 악성코드를 사용하여 백신(AV/EDR) 우회기법을 개발한 프로젝트입니다.
+      국내외 상용 백신 8종 우회에 성공하였고, 한국정보처리학회 ACK 2026에 논문을 게재하고 발표하였습니다.
     desc_en: |-
-      A project that developed antivirus (AV) evasion techniques using open-source malware.
-      Successfully bypassed six commercial AV products from Korea and abroad, and presented the work at ACK 2026, hosted by the Korea Information Processing Society (KIPS).
+      A project that developed antivirus (AV/EDR) evasion techniques using open-source malware.
+      Successfully bypassed eight commercial AV/EDR products from Korea and abroad, and published and presented a paper at ACK 2026, hosted by the Korea Information Processing Society (KIPS).
     status: ""
     role: AVAST 우회기법 개발(Earlybird APC injection,Sleep jitter)
     role_en: Developed AVAST evasion techniques (Early Bird APC injection, sleep jitter)
@@ -116,10 +116,10 @@ activities:
     period: 2026.06 ~ 2026.12
     desc: |-
       악성 페이로드를 이용한 백신 우회기법 개발 프로젝트를 진행 하였습니다.
-      개발한 우회기법 연구를 바탕으로 한국정보처리학회에 논문을 게재하였고 ACK 2026 에서 발표하였습니다.
+      개발한 우회기법 연구를 바탕으로 한국정보처리학회 ACK 2026에 논문을 게재하고 발표하였습니다.
     desc_en: |-
       Carried out a project developing antivirus evasion techniques using malicious payloads.
-      Based on this research, published a paper with the Korea Information Processing Society (KIPS) and presented it at ACK 2026.
+      Based on this research, published and presented a paper at ACK 2026, hosted by the Korea Information Processing Society (KIPS).
     icon: /assets/img/uploads/whitehat-school-logo.png
     links:
       - label: 공식 사이트
