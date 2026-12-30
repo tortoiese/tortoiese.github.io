@@ -5,7 +5,7 @@ site:
   title: Student studying Cybersecurity
   intro:
     - 명지대학교 정보통신공학과에 재학중이며 MJSEC 보안 동아리 5기 스터디 멘토 및 운영진으로 활동중입니다.
-    - WhiteHat School 4기에서 악성페이로드를 이용한 AV/EDR 우회기법 연구를 진행하였습니다.
+    - WhiteHat School 4기에서 악성페이로드를 이용한 AV/EDR 우회기법 연구를 진행했습니다.
     - 리버싱, 웹해킹, 포너블, 클라우드 보안, 악성코드 연구 및 개발 등에 관심이 있습니다.
   intro_en:
     - I am an undergraduate in Information and Communication Engineering at Myongji University, and a study mentor and staff member for the 5th cohort of the MJSEC security club.
@@ -86,8 +86,8 @@ projects:
     name: 악성페이로드의 변환 및 로딩방식에 따른 상용 AV 우회 POC코드 개발
     name_en: PoC Development for Bypassing Commercial AV by Payload Transformation and Loading Method
     desc: |-
-      오픈소스 악성코드를 사용하여 백신(AV/EDR) 우회기법을 개발한 프로젝트입니다.
-      국내외 상용 백신 8종 우회에 성공하였고, 한국정보처리학회 ACK 2026에 논문을 게재하고 발표하였습니다.
+      오픈소스 악성코드를 사용하여 백신(AV/EDR) 우회기법을 개발했습니다.
+      국내외 상용 백신 8종 우회에 성공했고, 한국정보처리학회 ACK 2026에 논문을 게재하고 발표했습니다.
     desc_en: |-
       A project that developed antivirus (AV/EDR) evasion techniques using open-source malware.
       Successfully bypassed eight commercial AV/EDR products from Korea and abroad, and published and presented a paper at ACK 2026, hosted by the Korea Information Processing Society (KIPS).
@@ -108,7 +108,7 @@ projects:
     stack: "Spring, React, Vite, Tailwind, Figma "
     name: 멋쟁이사자처럼 중앙톤
     name_en: LIKELION Central Hackathon
-    desc: 프론트엔드, 백엔드, 배포까지 전 과정을 직접 구현한 풀스택 개발 경험.
+    desc: 프론트엔드, 백엔드, 배포까지 전 과정을 직접 구현하며 풀스택 개발을 경험했습니다.
     desc_en: Full-stack development experience, building the entire process myself from frontend and backend to deployment.
     status: ""
     service: ENTRY
@@ -131,8 +131,8 @@ activities:
     subtitle_en: 1st Fleet, ROKS Yangmanchun
     period: 2024.05 ~ 2026.01
     desc: |-
-      갑판병
-      만기 전역
+      갑판병으로 복무했습니다.
+      만기 전역했습니다.
     desc_en: |-
       Deck seaman
       Discharged upon completion of service.
@@ -157,8 +157,8 @@ activities:
     subtitle_en: KISA (Korea Internet & Security Agency)
     period: 2026.06 ~ 2026.12
     desc: |-
-      악성 페이로드를 이용한 백신 우회기법 개발 프로젝트를 진행 하였습니다.
-      개발한 우회기법 연구를 바탕으로 한국정보처리학회 ACK 2026에 논문을 게재하고 발표하였습니다.
+      악성 페이로드를 이용한 백신 우회기법 개발 프로젝트를 진행했습니다.
+      개발한 우회기법 연구를 바탕으로 한국정보처리학회 ACK 2026에 논문을 게재하고 발표했습니다.
     desc_en: |-
       Carried out a project developing antivirus evasion techniques using malicious payloads.
       Based on this research, published and presented a paper at ACK 2026, hosted by the Korea Information Processing Society (KIPS).
@@ -200,8 +200,8 @@ certs:
     date: "2024.01"
     image: /assets/img/uploads/초경량-비행장치-조종사-자격증-1종.jpg
     desc: |-
-      초경량비행장치 조종사 자격증 1종.
-      최대이륙중량 25kg 초과이면서 연료를 제외한 자체중량 150kg 이하 기체 조종 가능.
+      초경량비행장치 조종사 자격증 1종을 취득했습니다.
+      최대이륙중량 25kg 초과이면서 연료를 제외한 자체중량 150kg 이하 기체를 조종할 수 있습니다.
     desc_en: |-
       Ultralight vehicle pilot certificate, Class 1.
       Qualified to fly aircraft with a maximum takeoff weight over 25 kg and an empty weight (excluding fuel) of 150 kg or less.
@@ -213,6 +213,14 @@ certs:
     desc: ""
     image: /assets/img/uploads/adsp-certificate.jpg
     file: ""
+  - name: WhiteHat School 4기 수료증
+    name_en: WhiteHat School, 4th cohort (Certificate of Completion)
+    issuer: KISA(한국인터넷진흥원)
+    issuer_en: Korea Internet & Security Agency (KISA)
+    date: "2026.12"
+    desc: 차세대 보안리더 양성 과정 238시간을 이수했습니다 (2026.06.08 ~ 2026.12.09).
+    desc_en: Completed 238 hours of the next-generation security leader program (2026.06.08 ~ 2026.12.09)
+    image: /assets/img/uploads/whitehat-school-4th-certificate.jpg
 education:
   - school: 명지대학교
     school_en: Myongji University
@@ -220,7 +228,7 @@ education:
     campus_en: Natural Science Campus
     icon: /assets/img/uploads/myongji-university-logo.png
     period: 2022.03 ~ 재학 중
-    desc: 정보통신공학과 학사 과정 (2028.02 졸업 예정)
+    desc: 정보통신공학과 학사 과정에 재학 중입니다 (2028.02 졸업 예정).
     desc_en: Bachelor's program in Information and Communication Engineering (expected graduation 2028.02)
 skills:
   - category: Frontend
