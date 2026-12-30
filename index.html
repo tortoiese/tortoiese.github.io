@@ -57,9 +57,8 @@
       <a class="brand" href="#home">{{ s.handle | escape }}</a>
       <nav class="site-nav" aria-label="주요 메뉴 / Main menu">
         <a href="#projects"><span class="t-ko">프로젝트</span><span class="t-en" lang="en">Projects</span></a>
-        <a href="#activities"><span class="t-ko">활동</span><span class="t-en" lang="en">Activities</span></a>
+        <a href="#about"><span class="t-ko">이력</span><span class="t-en" lang="en">Background</span></a>
         <a href="#certs"><span class="t-ko">자격증</span><span class="t-en" lang="en">Certifications</span></a>
-        <a href="#education"><span class="t-ko">학력</span><span class="t-en" lang="en">Education</span></a>
         <a href="#skills"><span class="t-ko">보유기술</span><span class="t-en" lang="en">Skills</span></a>
         <a href="#contact">Contact</a>
       </nav>
@@ -260,11 +259,24 @@
       </div>
     </section>
 
-    <!-- ───────── 활동 ───────── -->
-    <section id="activities" class="section container" aria-labelledby="activities-title">
-      <h2 class="section-title" id="activities-title"><span class="t-ko">활동</span><span class="t-en" lang="en">Activities</span></h2>
+    <!-- ───────── 이력 (학력 + 활동) ───────── -->
+    <section id="about" class="section container" aria-labelledby="about-title">
+      <h2 class="section-title" id="about-title"><span class="t-ko">이력</span><span class="t-en" lang="en">Background</span></h2>
 
       <ul class="timeline">
+        {%- comment %} 학력을 먼저, 이어서 활동을 한 타임라인에 보여줍니다 {% endcomment %}
+        {%- for item in p.education %}
+        {%- assign per_en = item.period | replace: "재학 중", "Present" | replace: "현재", "Present" %}
+        <li>
+          <p class="when">{% include t.html ko=item.period en=per_en %}</p>
+          <div>
+            <h3 class="item-title"><strong>{% include t.html ko=item.school en=item.school_en %}</strong>{% if item.campus and item.campus != "" %} <span>{% include t.html ko=item.campus en=item.campus_en %}</span>{% endif %}</h3>
+            {%- if item.desc and item.desc != "" %}
+            <p class="item-desc">{% include t.html ko=item.desc en=item.desc_en %}</p>
+            {%- endif %}
+          </div>
+        </li>
+        {%- endfor %}
         {%- for item in p.activities %}
         {%- assign per_en = item.period | replace: "현재", "Present" | replace: "진행 중", "Ongoing" %}
         <li>
@@ -320,26 +332,6 @@
             </div>
             {%- elsif cfile != "" %}
             <p class="item-links"><a href="{{ cfile | escape }}" target="_blank" rel="noopener"><span class="t-ko">자격증 보기 (PDF)</span><span class="t-en" lang="en">View certificate (PDF)</span></a></p>
-            {%- endif %}
-          </div>
-        </li>
-        {%- endfor %}
-      </ul>
-    </section>
-
-    <!-- ───────── 학력 ───────── -->
-    <section id="education" class="section container" aria-labelledby="education-title">
-      <h2 class="section-title" id="education-title"><span class="t-ko">학력</span><span class="t-en" lang="en">Education</span></h2>
-
-      <ul class="timeline">
-        {%- for item in p.education %}
-        {%- assign per_en = item.period | replace: "재학 중", "Present" | replace: "현재", "Present" %}
-        <li>
-          <p class="when">{% include t.html ko=item.period en=per_en %}</p>
-          <div>
-            <h3 class="item-title"><strong>{% include t.html ko=item.school en=item.school_en %}</strong>{% if item.campus and item.campus != "" %} <span>{% include t.html ko=item.campus en=item.campus_en %}</span>{% endif %}</h3>
-            {%- if item.desc and item.desc != "" %}
-            <p class="item-desc">{% include t.html ko=item.desc en=item.desc_en %}</p>
             {%- endif %}
           </div>
         </li>
