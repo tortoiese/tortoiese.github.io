@@ -529,6 +529,15 @@ html[data-lang="en"] .t-ko { display: none; }
 .js .timeline > li.is-focus > div { opacity: 1; transform: scale(1.03); }
 .js .timeline > li.is-focus .when { color: var(--accent); font-weight: 700; }
 
+/* 마우스를 올리거나 키보드로 들어간 항목은 스크롤 위치와 상관없이 또렷하게 */
+.js .timeline > li:hover > div,
+.js .timeline > li:focus-within > div { opacity: 1; }
+.js .timeline > li:hover :is(.item-desc, .item-media, .item-links),
+.js .timeline > li:focus-within :is(.item-desc, .item-media, .item-links) {
+  opacity: 1;
+  transform: none;
+}
+
 /* 마지막 노드까지 스크롤로 도달할 수 있게 아래 여백 확보 */
 .js .section:has(.timeline) { padding-bottom: 40vh; }
 
