@@ -141,8 +141,16 @@ activities:
     subtitle: 정보보안 동아리
     subtitle_en: Information security club
     period: 2026.03 ~ 현재
-    desc: 4.5기에 이어 현재 5기 스터디 멘토로 활동하고 있습니다.
-    desc_en: Following cohort 4.5, I am currently serving as a study mentor for the 5th cohort.
+    desc: |-
+      4기: 멘티
+      4.5기: 웹 해킹 멘토
+      5기: 종합 커리큘럼 멘토, MSG CTF 개발 참여 및 운영진
+      5.5기: 홍보부장, MJSEC 자체 서버 구축 & LMS 리뉴얼 개발
+    desc_en: |-
+      Cohort 4: Mentee
+      Cohort 4.5: Web hacking mentor
+      Cohort 5: General curriculum mentor, MSG CTF developer and organizer
+      Cohort 5.5: Head of PR, built MJSEC's own server and redeveloped the LMS
   - name: WhiteHat School 4기
     name_en: WhiteHat School, 4th cohort
     subtitle: KISA(한국인터넷진흥원)
