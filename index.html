@@ -57,7 +57,7 @@
       <a class="brand" href="#home">{{ s.handle | escape }}</a>
       <nav class="site-nav" aria-label="주요 메뉴 / Main menu">
         <a href="#projects"><span class="t-ko">프로젝트</span><span class="t-en" lang="en">Projects</span></a>
-        <a href="#about"><span class="t-ko">이력</span><span class="t-en" lang="en">Background</span></a>
+        <a href="#about"><span class="t-ko">경력</span><span class="t-en" lang="en">Experience</span></a>
         <a href="#certs"><span class="t-ko">자격증</span><span class="t-en" lang="en">Certifications</span></a>
         <a href="#skills"><span class="t-ko">보유기술</span><span class="t-en" lang="en">Skills</span></a>
         <a href="#contact">Contact</a>
@@ -259,9 +259,9 @@
       </div>
     </section>
 
-    <!-- ───────── 이력 (학력 + 활동) ───────── -->
+    <!-- ───────── 경력 (학력 + 활동) ───────── -->
     <section id="about" class="section container" aria-labelledby="about-title">
-      <h2 class="section-title" id="about-title"><span class="t-ko">이력</span><span class="t-en" lang="en">Background</span></h2>
+      <h2 class="section-title" id="about-title"><span class="t-ko">경력</span><span class="t-en" lang="en">Experience</span></h2>
 
       <ul class="timeline">
         {%- comment %} 학력을 먼저, 이어서 활동을 한 타임라인에 보여줍니다 {% endcomment %}
@@ -270,6 +270,10 @@
         <li>
           <p class="when">{% include t.html ko=item.period en=per_en %}</p>
           <div>
+            {%- if item.icon and item.icon != "" %}
+            {%- if item.icon contains "://" %}{% assign elogo = item.icon %}{% else %}{% assign elogo = item.icon | relative_url %}{% endif %}
+            <span class="act-logo"><img src="{{ elogo | escape }}" alt="{{ item.school | escape }} 로고" loading="lazy"></span>
+            {%- endif %}
             <h3 class="item-title"><strong>{% include t.html ko=item.school en=item.school_en %}</strong>{% if item.campus and item.campus != "" %} <span>{% include t.html ko=item.campus en=item.campus_en %}</span>{% endif %}</h3>
             {%- if item.desc and item.desc != "" %}
             <p class="item-desc">{% include t.html ko=item.desc en=item.desc_en %}</p>

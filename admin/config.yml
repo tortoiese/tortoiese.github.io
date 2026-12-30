@@ -181,6 +181,7 @@ collections:
               - { label: "학교 (영문)", name: school_en, widget: string, required: false, hint: "비워두면 영문 화면에서도 한글이 그대로 보입니다." }
               - { label: 캠퍼스/계열, name: campus, widget: string, required: false }
               - { label: "캠퍼스/계열 (영문)", name: campus_en, widget: string, required: false }
+              - { label: 로고, name: icon, widget: image, required: false, choose_url: true }
               - { label: 기간, name: period, widget: string, required: false }
               - { label: 설명, name: desc, widget: text, required: false }
               - { label: "설명 (영문)", name: desc_en, widget: text, required: false }
