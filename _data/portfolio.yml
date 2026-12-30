@@ -26,19 +26,22 @@ projects:
     org_en: Myongji University Capstone Design 2 (IC-PBL)
     stack: "Python, PySide6, SimPy, SciPy (MILP), OR-Tools (CP-SAT), SQLite, ChromaDB (RAG)"
     name: CLOVER
-    subtitle: 멀티로봇 공장 시뮬레이터 · AI 대화형 관제
-    subtitle_en: Multi-robot factory simulator · conversational AI control
+    icon: /assets/img/uploads/clover-robot-logo.png
+    subtitle: 멀티로봇 공장 시뮬레이터와 AI 대화형 관제
+    subtitle_en: Multi-robot factory simulator with conversational AI control
     desc: |-
-      제조 현장의 멀티로봇 작업 배정과 충전 스케줄링을 최적화하는 이산사건 시뮬레이션 플랫폼입니다 (클로봇 제안 주제).
-      다층 공장·3D 건물 뷰, 자연어 관제 콘솔(RAG), 운영안 비교와 ROI 분석을 제공합니다.
-      팀 시뮬레이션 실험(620회)의 새 지도 조건에서 RH-CP-SAT 정책은 가중치 휴리스틱보다 처리량이 11.3% 높았고, 납기 위반율은 35.3%에서 22.9%로 낮았습니다.
+      공장 환경을 모델링해 여러 로봇이 일하는 시뮬레이션을 만들었습니다 (클로봇 제안 주제).
+      로봇에게 일을 나눠주는 방식과 충전 시점을 바꿔가며 620회 실험했습니다.
+      그 결과 처음 보는 공장 지도에서 처리량은 11.3% 늘었고, 납기를 놓치는 비율은 35.3%에서 22.9%로 줄었습니다.
+      화면에서는 3D 공장 보기, 대화형 관제, ROI(투자 대비 수익) 비교를 할 수 있습니다.
     desc_en: |-
-      A discrete-event simulation platform that optimizes task assignment and charging schedules for multiple robots on a factory floor (topic proposed by Clobot).
-      It offers multi-floor factories with a 3D building view, a natural-language control console (RAG), operating-plan comparison and ROI analysis.
-      In the team's simulation study (620 runs), the RH-CP-SAT policy achieved 11.3% higher throughput than a weighted heuristic on unseen maps, and the deadline violation rate fell from 35.3% to 22.9%.
+      We modeled a factory floor and built a simulation in which multiple robots work (topic proposed by Clobot).
+      We ran 620 experiments, varying how tasks are assigned to robots and when they charge.
+      As a result, on unseen factory maps throughput rose by 11.3% and the share of missed deadlines fell from 35.3% to 22.9%.
+      The app offers a 3D factory view, conversational control and ROI (return on investment) comparison.
     status: ""
-    role: 팀장 · 프론트엔드 (PySide6 GUI, 다층 공장 3D 뷰)
-    role_en: Team lead · Frontend (PySide6 GUI, multi-floor 3D factory view)
+    role: 팀장, 프론트엔드 (PySide6 GUI, 다층 공장 3D 뷰)
+    role_en: Team lead, frontend (PySide6 GUI, multi-floor 3D factory view)
     images:
       - image: https://raw.githubusercontent.com/tortoiese/CLOVER/main/docs/images/01_main_window.png
         caption: 전체 화면
@@ -58,10 +61,10 @@ projects:
     name: MSG CTF
     desc: |-
       모두의 마블 스타일의 보드게임 형태로 문제를 풀어가는 웹 기반 CTF 플랫폼입니다.
-      2026.07 ~ 2026.11의 기간동안 플랫폼을 개발하고, 2026.11.08 대회를 운영했습니다 (75팀 · 150명 참가).
+      2026.07 ~ 2026.11의 기간동안 플랫폼을 개발하고, 2026.11.08 대회를 운영했습니다 (75팀, 150명 참가).
     desc_en: |-
       A web-based CTF platform where teams solve challenges on a board-game map, in the style of the game Modoo Marble.
-      Built the platform from 2026.07 to 2026.11 and ran the competition on 2026.11.08 (75 teams · 150 participants).
+      Built the platform from 2026.07 to 2026.11 and ran the competition on 2026.11.08 (75 teams, 150 participants).
     status: 대회 종료
     status_en: Event ended
     role: 플랫폼 개발 , 웹 화면 구조 설계 , Figma 디자인, 대회포스터 디자인
@@ -110,8 +113,8 @@ projects:
     status: ""
     service: ENTRY
     role: PM & Fullstack
-    subtitle: 해커톤 <ANIMAL LEAGUE> · 풀스택 개발
-    subtitle_en: Hackathon <ANIMAL LEAGUE> · Full-stack development
+    subtitle: 해커톤 <ANIMAL LEAGUE> 풀스택 개발
+    subtitle_en: Hackathon <ANIMAL LEAGUE>, full-stack development
     documents:
       - label: 해커톤 참가확인서
         label_en: Hackathon participation certificate
@@ -158,11 +161,11 @@ activities:
         url: https://whsedu.kr/home/kor/main.do
   - name: Baby Beavers 2기
     name_en: Baby Beavers, 2nd cohort
-    subtitle: Beaver Dam · 클라우드 보안 주니어 양성 프로그램
-    subtitle_en: Beaver Dam · Cloud security junior training program
+    subtitle: Beaver Dam 클라우드 보안 주니어 양성 프로그램
+    subtitle_en: Beaver Dam cloud security junior training program
     period: 2026.11 ~ 2027.02
     desc: |-
-      Beaver Dam이 지원하는 대학(원)생·취업준비생 대상 무상 클라우드 보안 교육 프로그램 2기로 활동하고 있습니다.
+      Beaver Dam이 지원하는 대학(원)생과 취업준비생 대상 무상 클라우드 보안 교육 프로그램 2기로 활동하고 있습니다.
       현업 보안 전문가의 오프라인 교육을 받은 뒤, 멘토와 함께 팀 프로젝트를 진행합니다.
     desc_en: |-
       Taking part in the 2nd cohort of Baby Beavers, a free cloud security training program for university students and job seekers, supported by Beaver Dam.
@@ -175,10 +178,10 @@ activities:
         url: https://baby.beaver-dam.net/kr
   - name: IBK기업은행
     name_en: Industrial Bank of Korea (IBK)
-    subtitle: 2027년도 동계 청년인턴 · IT 직무
-    subtitle_en: 2027 Winter Youth Internship · IT
+    subtitle: 2027년도 동계 청년인턴 IT 직무
+    subtitle_en: 2027 Winter Youth Internship, IT
     period: 2027.01 ~ 2027.02
-    desc: 2027년 동계 체험형 청년인턴(디지털·IT)에 선발되어, 본부부서에서 디지털·IT 업무를 지원합니다.
+    desc: 2027년 동계 체험형 청년인턴(디지털/IT)에 선발되어, 본부부서에서 디지털 및 IT 업무를 지원합니다.
     desc_en: Selected for the 2027 Winter Youth Internship (Digital & IT track), supporting digital and IT work at a headquarters department.
     icon: /assets/img/uploads/ibk-logo.png
 certs:
