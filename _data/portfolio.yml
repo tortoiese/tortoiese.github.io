@@ -19,6 +19,37 @@ links:
   email: albert419311@gmail.com
   linkedin: https://www.linkedin.com/in/tortoiese/
 projects:
+  - period: 2026.09 ~ 2026.12
+    demo: ""
+    github: https://github.com/tortoiese/CLOVER
+    org: 명지대학교 캡스톤디자인 2 (IC-PBL)
+    org_en: Myongji University Capstone Design 2 (IC-PBL)
+    stack: "Python, PySide6, SimPy, SciPy (MILP), OR-Tools (CP-SAT), SQLite, ChromaDB (RAG)"
+    name: CLOVER
+    subtitle: 멀티로봇 공장 시뮬레이터 · AI 대화형 관제
+    subtitle_en: Multi-robot factory simulator · conversational AI control
+    desc: |-
+      제조 현장의 멀티로봇 작업 배정과 충전 스케줄링을 최적화하는 이산사건 시뮬레이션 플랫폼입니다 (클로봇 제안 주제).
+      다층 공장·3D 건물 뷰, 자연어 관제 콘솔(RAG), 운영안 비교와 ROI 분석을 제공합니다.
+      팀 시뮬레이션 실험(620회)의 새 지도 조건에서 RH-CP-SAT 정책은 가중치 휴리스틱보다 처리량이 11.3% 높았고, 납기 위반율은 35.3%에서 22.9%로 낮았습니다.
+    desc_en: |-
+      A discrete-event simulation platform that optimizes task assignment and charging schedules for multiple robots on a factory floor (topic proposed by Clobot).
+      It offers multi-floor factories with a 3D building view, a natural-language control console (RAG), operating-plan comparison and ROI analysis.
+      In the team's simulation study (620 runs), the RH-CP-SAT policy achieved 11.3% higher throughput than a weighted heuristic on unseen maps, and the deadline violation rate fell from 35.3% to 22.9%.
+    status: ""
+    role: 팀장 · 프론트엔드 (PySide6 GUI, 다층 공장 3D 뷰)
+    role_en: Team lead · Frontend (PySide6 GUI, multi-floor 3D factory view)
+    images:
+      - image: https://raw.githubusercontent.com/tortoiese/CLOVER/main/docs/images/01_main_window.png
+        caption: 전체 화면
+        caption_en: Main window
+      - image: https://raw.githubusercontent.com/tortoiese/CLOVER/main/docs/images/02_building_3d.png
+        caption: 3D 건물 개요
+        caption_en: 3D building overview
+      - image: https://raw.githubusercontent.com/tortoiese/CLOVER/main/docs/images/07_dashboard_roi.png
+        caption: ROI 비교
+        caption_en: ROI comparison
+    team: ""
   - period: 2026.07 ~ 2026.11
     demo: ""
     github: https://github.com/MSG-CTF
@@ -142,6 +173,14 @@ activities:
         url: https://beaver-dam.net/kr
       - label: Baby Beavers
         url: https://baby.beaver-dam.net/kr
+  - name: IBK기업은행
+    name_en: Industrial Bank of Korea (IBK)
+    subtitle: 2027년도 동계 청년인턴 · IT 직무
+    subtitle_en: 2027 Winter Youth Internship · IT
+    period: 2027.01 ~ 2027.02
+    desc: 2027년 동계 체험형 청년인턴(디지털·IT)에 선발되어, 본부부서에서 디지털·IT 업무를 지원합니다.
+    desc_en: Selected for the 2027 Winter Youth Internship (Digital & IT track), supporting digital and IT work at a headquarters department.
+    icon: /assets/img/uploads/ibk-logo.png
 certs:
   - name: 초경량비행장치 조종사 자격증 1종
     name_en: Ultralight Vehicle Pilot Certificate, Class 1
